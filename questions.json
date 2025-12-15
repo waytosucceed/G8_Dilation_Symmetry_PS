@@ -1,0 +1,194 @@
+{
+  "heading": "G8_Dilation Symmetry",
+  "topics": [
+    {
+        "heading": "Dilation Symmetry",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Under dilation with scale factor 3, the length of a side of a square becomes 18 cm. What was the original side length?"
+    ],
+    "options": [
+      { "text": "9 cm" },
+      { "text": "6 cm" },
+      { "text": "12 cm" },
+      { "text": "15 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A line segment of length 4 cm is dilated by scale factor 4. What is the new length?"
+    ],
+    "options": [
+      { "text": "8 cm" },
+      { "text": "12 cm" },
+      { "text": "1 cm" },
+      { "text": "16 cm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Triangle A’B’C’ is the image of triangle ABC under a dilation. The dilation factor is…"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "1/2" },
+      { "text": "4" },
+      { "text": "1/4" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/40.png"
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Triangle A’B’C’ is the image of triangle ABC under a dilation with factor 2. The length of segment B’C’ is ______ units."
+    ],
+    "input": [""],
+    "answer": ["6"],
+    "image": "./assests/images/question/40.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Triangle A’B’C’ is the image of triangle ABC under a dilation with factor 3. The length of segment B’C’ is ______ units."
+    ],
+    "input": [""],
+    "answer": ["12"],
+    "image": "./assests/images/question/41.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Square A’B’C’D’ is the image of square ABCD under a dilation. The dilation factor is ______"
+    ],
+    "input": [""],
+    "answer": ["3"],
+    "image": "./assests/images/question/42.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The dilation factor for the given figure is ______.______"
+    ],
+    "input": ["",""],
+    "answer": ["1","5"],
+    "image": "./assests/images/question/43.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "The dilation factor for the given figure is",{
+              "fraction": {
+                "whole": "",
+                "numerator": "______",
+                "denominator": "______"
+              }
+            }
+    ],
+    "input": ["",""],
+    "answer": ["1","3"],
+    "image": "./assests/images/question/44.png"
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which image shows the dilation of scale factor 1.5 for the given shape?"
+    ],
+    "options": [
+      { "image": "./assests/images/option/42.png" },
+      { "image": "./assests/images/option/43.png" },
+      { "image": "./assests/images/option/44.png" },
+      { "image": "./assests/images/option/45.png" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/45.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "If a scale factor of dilation symmetry is less than 1, then your figure gets _____."
+    ],
+    "options": [
+      { "text": "Smaller" },
+      { "text": "Bigger" },
+      { "text": "Can’t say" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Write the dilation (scale factor) of quadrilateral MNOP using the origin as the center.<br>Scale factor = ______"
+    ],
+    "input": [""],
+    "answer": ["2"],
+    "image": "./assests/images/question/46.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What kind of symmetry is exhibited by the following diagram?"
+    ],
+    "options": [
+      { "text": "Dilation + translation symmetry" },
+      { "text": "Translation + reflection symmetry" },
+      { "text": "Reflection symmetry" },
+      { "text": "Dilation + reflection symmetry" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/47.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "What kind of symmetry is exhibited by the following diagram? (Square M’N’O’P’ is image of square MNOP)"
+    ],
+    "options": [
+      { "text": "Dilation + translation symmetry" },
+      { "text": "Translation + reflection symmetry" },
+      { "text": "Reflection symmetry" },
+      { "text": "Dilation symmetry" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/48.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "What combination of transformations is shown below?"
+    ],
+    "options": [
+      { "text": "Reflection, then rotation" },
+      { "text": "Reflection, then translation" },
+      { "text": "Translation, then reflection" },
+      { "text": "Translation, then rotation" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/49.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "In the following figure, the square MNOP is dilated to M’N’O’P’ by a scale factor of _____ with respect to origin and translated _____ units right respectively."
+    ],
+    "options": [
+      { "text": "3, 2" },
+      { "text": "1/3, 2" },
+      { "text": "1/3, 3" },
+      { "text": "1/2, 2" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/48.png"
+  }
+]
+
+
+      }
+  ]
+}
